@@ -340,3 +340,24 @@ $$d(M,\mathcal P)=\frac{|ax_M+by_M+cz_M+d|}{\sqrt{a^2+b^2+c^2}}$$
 $$V_{\text{tétraèdre}}=\frac13\,\mathcal A_{\text{base}}\times h$$
 
 **Réflexes de rédaction :** toujours **tester un point** après avoir trouvé une équation de plan ; justifier la **non‑colinéarité** de deux vecteurs ; conclure par une phrase en français.
+
+**Énoncé :** soit le plan $\mathcal P : 2x - y + 2z - 6 = 0$ et le point $M(1;\,3;\,4)$. Calculer la distance de $M$ à $\mathcal P$.
+
+**Étape 1 : lire les coefficients.** Le vecteur normal est $\vec n(2;-1;2)$, donc $a=2$, $b=-1$, $c=2$ et $d=-6$.
+
+**Étape 2 : numérateur.** On remplace $x,y,z$ par les coordonnées de $M$ :
+
+$$|2\times1-1\times3+2\times4-6|=|2-3+8-6|=|1|=1$$
+
+**Étape 3 : dénominateur.** C'est la norme du vecteur normal :
+
+$$\sqrt{2^2+(-1)^2+2^2}=\sqrt{9}=3$$
+
+**Étape 4 : conclusion.**
+
+$$d(M,\mathcal P)=\frac{1}{3}$$
+
+**Remarques à donner à l'élève :**
+- Si le numérateur vaut $0$, le point $M$ est dans le plan.
+- La valeur absolue est indispensable, car une distance est positive.
+- On peut vérifier avec la méthode du projeté. La droite $(MH)$ est $(1+2t;\ 3-t;\ 4+2t)$. On l'injecte dans le plan, ce qui donne $9t+1=0$, donc $t=-\frac13$. Alors $MH=|t|\times\|\vec n\|=\frac13\times3=\frac13$, ce qui confirme le résultat.
